@@ -1,0 +1,1 @@
+# AI-FRIDAY-N
